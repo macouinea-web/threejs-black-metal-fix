@@ -1,6 +1,6 @@
 # Why does my metal look black in Three.js?
 
-[Try the live example](https://macouinea-web.github.io/threejs-black-metal-fix/) · [Download the 512 px HDR](./02-Graphite-512.hdr)
+[Try the live example](https://macouinea-web.github.io/threejs-black-metal-fix/) · [Download the 512 px HDR](https://github.com/macouinea-web/threejs-black-metal-fix/raw/refs/heads/main/02-Graphite-512.hdr)
 
 ![The same machined dial without lighting and with Graphite](./before-after.webp)
 
